@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>victoriafalls2go – Tours & Transfers | Zimbabwe Zambia Botswana</title>
+  <meta name="description" content="Victoria Falls 2 Go – 24/7 airport transfers, adrenalin activities, safaris and tours across Zimbabwe, Zambia & Botswana. Book on WhatsApp.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --green: #0a3d2e;
+      --gold: #d49b3f;
+      --orange: #e76f51;
+      --ivory: #f4f1de;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Poppins', sans-serif; background: var(--ivory); color: #1a2e28; }
+    h1,h2,h3 { font-family: 'Montserrat', sans-serif; }
+    .african-pattern {
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%230a3d2e' fill-opacity='0.04'%3E%3Cpath d='M30 0l15 15-15 15-15zM0 30l15 15-15-15zM60 30l15 15-15-15z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .glass { backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+    .shadow-wild { box-shadow: 0 20px 40px -15px rgba(10,61,46,0.25); }
+    .float { animation: float 6s ease-in-out infinite; }
+    @keyframes float { 0%,100% { transform: translateY(0)} 50% { transform: translateY(-10px)} }
+    details > summary { list-style: none; }
+    details > summary::-webkit-details-marker { display: none; }
+  </style>
+</head>
+<body class="antialiased">
+  <!-- Header -->
+  <header class="fixed top-0 w-full z-50">
+    <nav class="bg-[#0a3d2e]/90 glass border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="flex items-center justify-between h-[72px]">
+          <a href="#home" class="flex items-center gap-2">
+            <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-[#d49b3f] to-[#e76f51] flex items-center justify-center shadow-lg">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2C7 7 4 10 4 14a8 8 0 0016 0c0-4-3-7-8-12z" fill="white" opacity="0.95"/></svg>
+            </div>
+            <span class="text-[22px] font-black tracking-tight text-[#f4f1de]">victoriafalls<span class="text-[#d49b3f]">2</span><span class="text-[#e76f51]">go</span></span>
+          </a>
+          <div class="hidden md:flex items-center gap-7 text-[15px] font-medium text-[#f4f1de]/90">
+            <a href="#home" class="hover:text-white transition">Home</a>
+            <a href="#transfers" class="hover:text-white transition">Transfers</a>
+            <a href="#adrenalin" class="hover:text-white transition">Adrenalin</a>
+            <a href="#safari" class="hover:text-white transition">Safari</a>
+            <a href="#tours" class="hover:text-white transition">Tours</a>
+            <a href="#book" class="hover:text-white transition">Book Now</a>
+          </div>
+          <div class="flex items-center gap-3">
+            <a href="https://wa.me/263777058665?text=Hi%20victoriafalls2go!%20I%20need%20a%20transfer%2Ftour" target="_blank" class="hidden sm:inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#1db954] text-white font-semibold px-4 py-2.5 rounded-xl shadow-wild transition">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.9 11.9 0 0012 0 12 12 0 000 12c0 2.1.6 4.2 1.6 6L0 24l6.3-1.6A12 0 0012 24a12 0 008.5-20.5zM12 22a10 0 01-5.1-1.4l-.4-.2-3.7 1 1-3.6-.3-.4A10 0 1122 12 10 0 0112 22zm5.5-7.6c-.3-.2-1.8-.9-2-1s-.5-.1-.7.2c-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1a8.3 8.3 0 01-2.5-1.5 9.3 9.3 0 01-1.7-2.1c-.2-.3 0-.5.1-.7l.5-.6c.1-.2.2-.3.3-.5l.1-.4c0-.2 0-.4-.1-.6l-1-2.4c-.3-.6-.5-.8-.5h-.7c-.2 0-.5.1-.8.4s-1 1-1 2.4 1 2.8 1.2 3 .2.3.3.7.5 1.2.9 1.6c.4.4 1 .7 1.6.9.5.2 1 .3 1.3.2.3 0 .6-.2.8-.4l.4-.5c.1-.1.2-.1.3 0l1.5.7c.1 0 .3 0 .4-.1.1-.1.2-.2.2-.3 0-.3 0-.7-.2-1z"/></svg>
+              WhatsApp
+            </a>
+            <button id="menuBtn" class="md:hidden w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-white">
+              <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+            </button>
+          </div>
+        </div>
+      <div id="mobileMenu" class="md:hidden hidden border-t border-white/10 bg-[#0a3d2e]">
+        <div class="px-4 py-3 grid grid-cols-2 gap-3 text-[#f4f1de] text-sm">
+          <a href="#transfers" class="py-2">Transfers</a>
+          <a href="#adrenalin" class="py-2">Adrenalin</a>
+          <a href="#safari" class="py-2">Safari</a>
+          <a href="#tours" class="py-2">Tours</a>
+          <a href="#pricing" class="py-2">Pricing</a>
+          <a href="#book" class="py-2">Book Now</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="relative h-[100vh] min-h-[720px] flex items-center pt-[72px]">
+    <div class="absolute inset-0 bg-gradient-to-b from-[#0a3d2e]/85 via-[#0a3d2e]/65 to-[#0a3d2e]/90"></div>
+    <div class="absolute inset-0 african-pattern opacity-30"></div>
+    
+    <div class="relative z-10 max-w-7xl mx-auto px-6 w-full">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 bg-white/10 glass border border-white/20 rounded-full px-4 py-1.5 mb-6">
+          <span class="w-2 h-2 rounded-full bg-[#e76f51] animate-pulse"></span>
+          <span class="text-[#f4f1de]/90 text-xs tracking-widest uppercase font-semibold">Zimbabwe • Zambia • Botswana</span>
+        </div>
+        <h1 class="text-4xl sm:text-5xl lg:text-[68px] leading-[1.05] font-black text-[#f4f1de] drop-shadow-2xl">
+          Victoria Falls 2 Go
+          <span class="block text-[#d49b3f] mt-1">Your Wild Africa Starts Here</span>
+        </h1>
+        <p class="mt-5 text-lg sm:text-xl text-[#f4f1de]/85 max-w-xl">Transfers & Tours across Zimbabwe • Zambia • Botswana. Airport pickups, adrenalin, safaris, helicopters & sunset cruises – booked instantly on WhatsApp.</p>
+        <div class="mt-8 flex flex-col sm:flex-row gap-3">
+          <a href="https://wa.me/263777058665?text=hi%20can%20i%20book%20a%20tour" target="_blank" class="inline-flex items-center justify-center gap-2 bg-[#e76f51] hover:bg-[#d85e41] text-white font-bold px-7 py-4 rounded-2xl shadow-wild text-base transition">
+            Book on WhatsApp
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a href="mailto:tinashejere08@gmail.com?subject=Victoria%20Falls%20Booking" class="inline-flex items-center justify-center gap-2 bg-white/95 hover:bg-white text-[#0a3d2e] font-bold px-7 py-4 rounded-2xl shadow-wild text-base transition">
+            Email Us
+          </a>
+        </div>
+      </div>
+
+      <div class="mt-12 sm:mt-16 grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-3xl">
+        <div class="float bg-white/10 glass border border-white/20 rounded-2xl px-5 py-3 flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-[#d49b3f]/30 flex items-center justify-center text-lg">🚐</div>
+          <div><p class="text-white font-semibold leading-tight">24/7 Transfers</p><p class="text-white/70 text-xs">All airports & borders</p></div>
+        </div>
+        <div class="float [animation-delay:0.5s] bg-white/10 glass border border-white/20 rounded-2xl px-5 py-3 flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-[#d49b3f]/30 flex items-center justify-center text-lg">🌍</div>
+          <div><p class="text-white font-semibold leading-tight">Local Experts</p><p class="text-white/70 text-xs">Based in Vic Falls</p></div>
+        </div>
+        <div class="float [animation-delay:1s] bg-white/10 glass border border-white/20 rounded-2xl px-5 py-3 flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-[#d49b3f]/30 flex items-center justify-center text-lg">💰</div>
+          <div><p class="text-white font-semibold leading-tight">Best Price</p><p class="text-white/70 text-xs">Pay on arrival</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Zebra divider -->
+  <div class="h-6 w-full overflow-hidden bg-[#f4f1de]">
+    <svg width="100%" height="24" viewBox="0 0 1200 24" preserveAspectRatio="none">
+      <defs><pattern id="z1" patternUnits="userSpaceOnUse" width="40" height="24" patternTransform="rotate(45)"><rect width="18" height="24" fill="#0a3d2e" opacity="0.08"/></pattern></defs>
+      <rect width="1200" height="24" fill="url(#z1)"/>
+    </svg>
+  </div>
+
+  <!-- DESTINATIONS -->
+  <section class="py-12 sm:py-16 bg-[#f4f1de] african-pattern">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-3 gap-5">
+        <div class="group bg-white rounded-[28px] p-[1px] shadow-wild hover:shadow-2xl transition">
+          <div class="bg-[#0a3d2e] rounded-[27px] p-6 h-full text-[#f4f1de]">
+            <div class="text-3xl mb-3">🇿🇼</div>
+            <h3 class="font-bold text-xl">Zimbabwe</h3>
+            <p class="opacity-80 mt-1">Victoria Falls Town • Hwange National Park • Zambezi NP</p>
+          </div>
+        </div>
+        <div class="group bg-white rounded-[28px] p-[1px] shadow-wild hover:shadow-2xl transition">
+          <div class="bg-gradient-to-br from-[#d49b3f] to-[#e76f51] rounded-[27px] p-6 h-full text-white">
+            <div class="text-3xl mb-3">🇿🇲</div>
+            <h3 class="font-bold text-xl">Zambia</h3>
+            <p class="opacity-95 mt-1">Livingstone • Devil's Pool • Microlight flights</p>
+          </div>
+        </div>
+        <div class="group bg-white rounded-[28px] p-[1px] shadow-wild hover:shadow-2xl transition">
+          <div class="bg-[#0a3d2e] rounded-[27px] p-6 h-full text-[#f4f1de]">
+            <div class="text-3xl mb-3">🇧🇼</div>
+            <h3 class="font-bold text-xl">Botswana</h3>
+            <p class="opacity-80 mt-1">Chobe National Park • Kasane • Kazungula Border</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRANSFERS -->
+  <section id="transfers" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="inline-block bg-[#e76f51]/10 text-[#e76f51] font-semibold px-3 py-1 rounded-full text-xs uppercase tracking-wider mb-3">Transfers</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-[#0a3d2e] leading-tight">Airport, Hotel & Border Transfers – On Time, Every Time</h2>
+          <p class="mt-4 text-[#1a2e28]/80 text-lg">Comfortable 4x4s & vans, English-speaking local drivers, meet & greet with name board. We track your flight.</p>
+          <ul class="mt-6 space-y-3">
+            <li class="flex gap-3"><span class="mt-1 w-6 h-6 rounded-lg bg-[#d49b3f]/20 flex items-center justify-center text-sm">✓</span><span>Victoria Falls Airport (VFA) ↔ Hotels / Town</span></li>
+            <li class="flex gap-3"><span class="mt-1 w-6 h-6 rounded-lg bg-[#d49b3f]/20 flex items-center justify-center text-sm">✓</span><span>Livingstone Airport (LVI) ↔ Vic Falls</span></li>
+            <li class="flex gap-3"><span class="mt-1 w-6 h-6 rounded-lg bg-[#d49b3f]/20 flex items-center justify-center text-sm">✓</span><span>Kasane Airport (BBK) ↔ Chobe / Vic Falls</span></li>
+            <li class="flex gap-3"><span class="mt-1 w-6 h-6 rounded-lg bg-[#d49b3f]/20 flex items-center justify-center text-sm">✓</span><span>Kazungula Border transfers (Zim/Zam/Bots)</span></li>
+            <li class="flex gap-3"><span class="mt-1 w-6 h-6 rounded-lg bg-[#d49b3f]/20 flex items-center justify-center text-sm">✓</span><span>Hwange National Park transfers</span></li>
+          </ul>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="https://wa.me/263777058665?text=hi%20can%20i%20book%20Airport%20Transfer" target="_blank" class="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#1db954] text-white font-semibold px-6 py-3 rounded-xl shadow-wild transition">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.9 11.9 0 0012 0 12 12 0 000 12c0 2.1.6 4.2 1.6 6L0 24l6.3-1.6A12 0 0012 24a12 0 008.5-20.5zM12 22a10 0 01-5.1-1.4l-.4-.2-3.7 1 1-3.6-.3-.4A10 0 1122 12 10 0 0112 22zm5.5-7.6c-.3-.2-1.8-.9-2-1s-.5-.1-.7.2c-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1a8.3 8.3 0 01-2.5-1.5 9.3 9.3 0 01-1.7-2.1c-.2-.3 0-.5.1-.7l.5-.6c.1-.2.2-.3.3-.5l.1-.4c0-.2 0-.4-.1-.6l-1-2.4c-.3-.6-.5-.8-.5h-.7c-.2 0-.5.1-.8.4s-1 1-1 2.4 1 2.8 1.2 3 .2.3.3.7.5 1.2.9 1.6c.4.4 1 .7 1.6.9.5.2 1 .3 1.3.2.3 0 .6-.2.8-.4l.4-.5c.1-.1.2-.1.3 0l1.5.7c.1 0 .3 0 .4-.1.1-.1.2-.2.2-.3 0-.3 0-.7-.2-1z"/></svg>
+              WhatsApp
+            </a>
+            <a href="mailto:tinashejere08@gmail.com?subject=Booking%20Airport%20Transfer&body=hi%20can%20i%20book%20Airport%20Transfer" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold border border-[#0a3d2e]/20 text-[#0a3d2e] hover:bg-[#f4f1de] transition">
+              ✉️ Email
+            </a>
+            <a href="#pricing" class="px-6 py-3 rounded-xl font-semibold border border-[#0a3d2e]/20 hover:bg-[#f4f1de] transition">See Rates</a>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="rounded-[28px] shadow-wild w-full h-[420px] bg-gradient-to-br from-[#0a3d2e] to-[#1a5840] flex items-center justify-center overflow-hidden">
+            <p class="text-white/50 text-center font-semibold text-lg">🚗 Transfer Vehicle</p>
+          </div>
+          <div class="absolute -bottom-6 -left-6 bg-white rounded-2xl p-5 shadow-xl border border-black/5">
+            <p class="text-xs uppercase tracking-wider text-[#0a3d2e]/60 font-semibold">Available</p>
+            <p class="text-2xl font-black text-[#0a3d2e]">24 Hours</p>
+            <p class="text-sm text-[#0a3d2e]/70">WhatsApp instant confirmation</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADRENALIN -->
+  <section id="adrenalin" class="py-16 sm:py-24 bg-[#f4f1de] african-pattern">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="flex items-end justify-between flex-wrap gap-4 mb-10">
+        <div>
+          <span class="inline-block bg-[#0a3d2e] text-[#f4f1de] font-semibold px-3 py-1 rounded-full text-xs uppercase tracking-wider mb-3">Adrenalin</span>
+          <h2 class="text-3xl sm:text-4xl font-black text-[#0a3d2e]">Gorge, Bungee, Raft & Zip</h2>
+        </div>
+        <p class="text-[#1a2e28]/70 max-w-md">All activities operated by Wild Horizons / Shearwater. Park fees where shown are payable on day.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+        <!-- White Water Rafting -->
+        <div class="group bg-white rounded-[24px] overflow-hidden shadow-wild hover:-translate-y-1 transition">
+          <div class="relative h-52 overflow-hidden bg-gradient-to-br from-[#0a3d2e] to-[#1a5840] flex items-center justify-center">
+            <p class="text-white/40 text-sm">🌊 Rafting</p>
+            <div class="absolute top-3 right-3 bg-[#0a3d2e] text-white text-xs font-bold px-2.5 py-1 rounded-lg">$174</div>
+          </div>
+          <div class="p-5">
+            <h3 class="font-bold text-lg text-[#0a3d2e]">White Water Rafting</h3>
+            <p class="text-sm text-[#1a2e28]/70 mt-1">Full day • Grade 5 rapids • +$12 park fee</p>
+            <div class="mt-4 grid grid-cols-2 gap-2">
+              <a href="https://wa.me/263777058665?text=hi%20can%20i%20book%20White%20Water%20Rafting" target="_blank" class="inline-flex items-center justify-center gap-1.5 bg-[#25D366] hover:bg-[#1db954] text-white font-semibold py-2.5 rounded-xl transition text-sm">WhatsApp</a>
+              <a href="mailto:tinashejere08@gmail.com?subject=Booking%20White%20Water%20Rafting&body=hi%20can%20i%20book%20White%20Water%20Rafting" class="inline-flex items-center justify-center gap-1.5 border border-[#0a3d2e]/20 text-[#0a3d2e] font-semibold py-2.5 rounded-xl hover:bg-[#f4f1de] transition text-sm">✉️ Email</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gorge Swing -->
+        <div class="group bg-white rounded-[24px] overflow-hidden shadow-wild hover:-translate-y-1 transition">
+          <div class="relative h-52 overflow-hidden bg-gradient-to-br from-[#d49b3f] to-[#e76f51] flex items-center justify-center">
+            <p class="text-white/40 text-sm">🌈 Gorge Swing</p>
+            <div class="absolute top-3 right-3 bg-[#0a3d2e] text-white text-xs font-bold px-2.5 py-1 rounded-lg">$134</div>
+          </div>
+          <div class="p-5">
+            <h3 class="font-bold text-lg text-[#0a3d2e]">Gorge Swing</h3>
+            <p class="text-sm text-[#1a2e28]/70 mt-1">70m freefall • +$6 park fee</p>
+            <div class="mt-4 grid grid-cols-2 gap-2">
+              <a href="https://wa.me/263777058665?text=hi%20can%20i%20book%20Gorge%20Swing" target="_blank" class="inline-flex items-center justify-center gap-1.5 bg-[#25D366] hover:bg-[#1db954] text-white font-semibold py-2.5 rounded-xl transition text-sm">WhatsApp</a>
+              <a href="mailto:tinashejere08@gmail.com?subject=Booking%20Gorge%20Swing&body=hi%20can%20i%20book%20Gorge%20Swing" class="inline-flex items-center justify-center gap-1.5 border border-[#0a3d2e]/20 text-[#0a3d2e] font-semibold py-2.5 rounded-xl hover:bg-[#f4f1de] transition text-sm">✉️ Email</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tandem Gorge Swing -->
+        <div class="group bg-white rounded-[24px] overflow-hidden shadow-wild hover:-translate-y-1 transition">
+          <div class="relative h-52 overflow-hidden bg-gradient-to-br from-[#0a3d2e] to-[#1a5840] flex items-center justify-center">
+            <p class="text-white/40 text-sm">👥 Tandem Swing</p>
+            <div class="absolute top-3 right-3 bg-[#0a3d2e] text-white text-xs font-bold px-2.5 py-1 rounded-lg">$201</div>
+          </div>
+          <div class="p-5">
+            <h3 class="font-bold text-lg text-[#0a3d2e]">Tandem Gorge Swing</h3>
+            <p class="text-sm text-[#1a2e28]/70 mt-1">Swing together • +$6 park fee</p>
+            <div class="mt-4 grid grid-cols-2 gap-2">
+              <a href="https://wa.me/263777058665?text=hi%20can%20i%20book%20Tandem%20Gorge%20Swing" target="_blank" class="inline-flex items-center justify-center gap-1.5 bg-[#25D366] hover:bg-[#1db954] text-white font-semibold py-2.5 rounded-xl transition text-sm">WhatsApp</a>
+              <a href="mailto:tinashejere08@gmail.com?subject=Booking%20Tandem%20Gorge%20Swing&body=hi%20can%20i%20book%20Tandem%20Gorge%20Swing" class="inline-flex items-center justify-center gap-1.5 border border-[#0a3d2e]/20 text-[#0a3d2e] font-semibold py-2.5 rounded-xl hover:bg-[#f4f1de] transition text-sm">✉️ Email</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bungee -->
+        <div class="group bg-white rounded-[24px] overflow-hidden shadow-wild hover:-translate-y-1 transition">
+          <div class="relative h-52 overflow-hidden bg-gradient-to-br from-[#d49b3f] to-[#e76f51] flex items-center justify-center">
+            <p class="text-white/40 text-sm">🪂 Bungee</p>
+            <div class="absolute top-3 right-3 bg-[#0a3d2e] text-white text-xs font-bold px-2.5 py-1 rounded-lg">$194</div>
+          </div>
+          <div class="p-5">
+            <h3 class="font-bold text-lg text-[#0a3d2e]">Bungee Jump Solo</h3>
+            <p class="text-sm text-[#1a2e28]/70 mt-1">111m Victoria Falls Bridge</p>
+            <div class="mt-4 grid grid-cols-2 gap-2">
+              <a href="https://wa.me/263777058665?text=hi%20can%20i%20book%20Bungee%20Jump%20Solo" target="_blank" class="inline-flex items-center justify-center gap-1.5 bg-[#25D366] hover:bg-[#1db954] text-white font-semibold py-2.5 rounded-xl transition text-sm">WhatsApp</a>
+              <a href="mailto:tinashejere08@gmail.com?subject=Booking%20Bungee%20Jump%20Solo&body=hi%20can%20i%20book%20Bungee%20Jump%20Solo" class="inline-flex items-center justify-center gap-1.5 border border-[#0a3d2e]/20 text-[#0a3d2e] font-semibold py-2.5 rounded-xl hover:bg-[#f4f1de] transition text-sm">✉️ Email</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAFARI -->
+  <section id="safari" class="py-16 sm:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="max-w-2xl">
+        <span class="inline-block bg-[#d49b3f]/15 text-[#0a3d2e] font-semibold px-3 py-1 rounded-full text-xs uppercase tracking-wider mb-3">Safari</span>
+        <h2 class="text-3xl sm:text-4xl font-black text-[#0a3d2e]">Chobe Day Trip & Hwange Safaris</h2>
+        <p class="mt-3 text-[#1a2e28]/80">Game drives and river cruises across Botswana and Zimbabwe. Park fees included where stated.</p>
+      </div>
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <div class="bg-[#f4f1de] rounded-[24px] p-6 shadow-wild hover:shadow-lg transition">
+          <h3 class="font-bold text-lg text-[#0a3d2e]">🐘 Chobe Full Day</h3>
+          <p class="text-sm mt-1">Botswana • game drive + river cruise • $185 pp</p>
+          <div class="mt-4 flex gap-2">
+            <a href="https://wa.me/263777058665?text=hi%20can%20i%20book%20Chobe%20Full%20Day" target="_blank" class="text-sm font-semibold text-white bg-[#25D366] px-4 py-2 rounded-lg hover:bg-[#1db954] transition">WhatsApp</a>
+            <a href="mailto:tinashejere08@gmail.com?subject=Booking%20Chobe%20Full%20Day&body=hi%20can%20i%20book%20Chobe%20Full%20Day" class="text-sm font-semibold border border-[#0a3d2e]/20 text-[#0a3d2e] px-4 py-2 rounded-lg hover:bg-white transition">Email</a>
+          </div>
+        </div>
+        <div class="bg-[#f4f1de] rounded-[24px] p-6 shadow-wild hover:shadow-lg transition">
+          <h3 class="font-bold text-lg text-[#0a3d2e]">🦁 Hwange Day Trip</h3>
+          <p class="text-sm mt-1">Zimbabwe • big 5 • $195 pp</p>
+          <div class="mt-4 flex gap-2">
+            <a href="https://wa.me/263777058665?text=hi%20can%20i%20book%20Hwange%20Day%20Trip" target="_blank" class="text-sm font-semibold text-white bg-[#25D366] px-4 py-2 rounded-lg hover:bg-[#1db954] transition">WhatsApp</a>
+            <a href="mailto:tinashejere08@gmail.com?subject=Booking%20Hwange%20Day%20Trip&body=hi%20can%20i%20book%20Hwange%20Day%20Trip" class="text-sm font-semibold border border-[#0a3d2e]/20 text-[#0a3d2e] px-4 py-2 rounded-lg hover:bg-white transition">Email</a>
+          </div>
+        </div>
+        <div class="bg-[#f4f1de] rounded-[24px] p-6 shadow-wild hover:shadow-lg transition">
+          <h3 class="font-bold text-lg text-[#0a3d2e]">🌅 Zambezi Sunset Cruise</h3>
+          <p class="text-sm mt-1">2.5 hours • drinks & snacks • $65 pp</p>
+          <div class="mt-4 flex gap-2">
+            <a href="https://wa.me/263777058665?text=hi%20can%20i%20book%20Zambezi%20Sunset%20Cruise" target="_blank" class="text-sm font-semibold text-white bg-[#25D366] px-4 py-2 rounded-lg hover:bg-[#1db954] transition">WhatsApp</a>
+            <a href="mailto:tinashejere08@gmail.com?subject=Booking%20Zambezi%20Sunset%20Cruise&body=hi%20can%20i%20book%20Zambezi%20Sunset%20Cruise" class="text-sm font-semibold border border-[#0a3d2e]/20 text-[#0a3d2e] px-4 py-2 rounded-lg hover:bg-white transition">Email</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOURS -->
+  <section id="tours" class="py-16 sm:py-24 bg-[#f4f1de] african-pattern">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="max-w-2xl">
+        <span class="inline-block bg-[#0a3d2e] text-white font-semibold px-3 py-1 rounded-full text-xs uppercase tracking-wider mb-3">Tours</span>
+        <h2 class="text-3xl sm:text-4xl font-black text-[#0a3d2e]">Falls Tours, Helicopter & Devil's Pool</h2>
+      </div>
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-[24px] p-6 shadow-wild hover:shadow-lg transition">
+          <h3 class="font-bold text-[#0a3d2e]">💧 Victoria Falls Tour (Zim)</h3>
+          <p class="text-sm text-[#1a2e28]/70 mt-2">$45 pp + $30 park fee</p>
+          <a href="https://wa.me/263777058665?text=hi%20can%20i%20book%20Victoria%20Falls%20Tour" target="_blank" class="mt-4 inline-block text-sm font-semibold text-[#e76f51] hover:text-[#d85e41] transition">Book on WhatsApp →</a>
+        </div>
+        <div class="bg-white rounded-[24px] p-6 shadow-wild hover:shadow-lg transition">
+          <h3 class="font-bold text-[#0a3d2e]">🚁 Helicopter Flight 15min</h3>
+          <p class="text-sm text-[#1a2e28]/70 mt-2">$175 pp • Flight of Angels</p>
+          <a href="https://wa.me/263777058665?text=hi%20can%20i%20book%20Helicopter%20Flight" target="_blank" class="mt-4 inline-block text-sm font-semibold text-[#e76f51] hover:text-[#d85e41] transition">Book on WhatsApp →</a>
+        </div>
+        <div class="bg-white rounded-[24px] p-6 shadow-wild hover:shadow-lg transition">
+          <h3 class="font-bold text-[#0a3d2e]">😱 Livingstone Island – Devil's Pool</h3>
+          <p class="text-sm text-[#1a2e28]/70 mt-2">Seasonal • from $120</p>
+          <a href="https://wa.me/263777058665?text=hi%20can%20i%20book%20Devils%20Pool" target="_blank" class="mt-4 inline-block text-sm font-semibold text-[#e76f51] hover:text-[#d85e41] transition">Book on WhatsApp →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing" class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-3xl font-black text-[#0a3d2e] mb-6">Popular Prices (USD)</h2>
+      <div class="grid md:grid-cols-2 gap-6 text-sm">
+        <div class="bg-[#f4f1de] rounded-2xl p-6 border border-[#0a3d2e]/10">
+          <p class="mb-4"><strong class="text-[#0a3d2e]">Airport Transfer VFA – Town:</strong> <span class="text-[#e76f51]">$25</span> (1-2pax), <span class="text-[#e76f51]">$35</span> (3-4pax)</p>
+          <p class="mb-4"><strong class="text-[#0a3d2e]">Victoria Falls – Livingstone:</strong> <span class="text-[#e76f51]">$90</span> per vehicle</p>
+          <p><strong class="text-[#0a3d2e]">Victoria Falls – Kasane:</strong> <span class="text-[#e76f51]">$160</span> per vehicle</p>
+        </div>
+        <div class="bg-[#f4f1de] rounded-2xl p-6 border border-[#0a3d2e]/10">
+          <p class="mb-4"><strong class="text-[#0a3d2e]">Park Fees:</strong> <span class="text-[#e76f51]">Zim Falls $30</span>, <span class="text-[#e76f51]">Zam Falls $20</span>, <span class="text-[#e76f51]">Chobe $20</span></p>
+          <p class="mb-4"><strong class="text-[#0a3d2e]">Payment:</strong> Cash USD, EcoCash, InnBucks, Mukuru, Transfer</p>
+          <p><strong class="text-[#0a3d2e]">Note:</strong> Prices subject to change – confirm on WhatsApp</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY BOOK -->
+  <section class="py-16 sm:py-20 bg-[#f4f1de] african-pattern">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="max-w-3xl mx-auto text-center">
+        <h2 class="text-3xl sm:text-4xl font-black text-[#0a3d2e]">Why Book With Us</h2>
+        <p class="mt-3 text-[#1a2e28]/80">We are based in Victoria Falls – not an overseas agent. You get local prices, instant WhatsApp support, and trusted drivers and guides across three countries.</p>
+        <div class="mt-8 grid sm:grid-cols-3 gap-4 text-left">
+          <div class="bg-white p-5 rounded-2xl shadow-wild hover:shadow-lg transition">
+            <p class="font-bold text-[#0a3d2e]">👥 Local Team</p>
+            <p class="text-sm mt-1 text-[#1a2e28]/70">Meet & greet every arrival</p>
+          </div>
+          <div class="bg-white p-5 rounded-2xl shadow-wild hover:shadow-lg transition">
+            <p class="font-bold text-[#0a3d2e]">⚡ Instant Booking</p>
+            <p class="text-sm mt-1 text-[#1a2e28]/70">WhatsApp confirmation in minutes</p>
+          </div>
+          <div class="bg-white p-5 rounded-2xl shadow-wild hover:shadow-lg transition">
+            <p class="font-bold text-[#0a3d2e]">🛡️ Safe & Licensed</p>
+            <p class="text-sm mt-1 text-[#1a2e28]/70">Vetted operators, insured vehicles</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST / TERMS CTA -->
+  <section id="terms" class="py-16 sm:py-20 bg-white">
+    <div class="max-w-3xl mx-auto px-6 text-center">
+      <div class="inline-flex items-center gap-2 bg-[#0a3d2e]/5 text-[#0a3d2e] px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider mb-4">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        Trust & Support
+      </div>
+      <h2 class="text-3xl sm:text-4xl font-black text-[#0a3d2e]">Book With Confidence</h2>
+      <p class="mt-3 text-[#1a2e28]/80 text-lg">Clear terms, local support, instant confirmation</p>
+      <button onclick="openTerms()" class="mt-8 inline-flex items-center gap-2 bg-[#0a3d2e] hover:bg-[#083123] text-white font-semibold px-6 py-3 rounded-full shadow-wild transition">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6z"/><path d="M14 2v6h6"/></svg>
+        View Terms & Conditions
+      </button>
+    </div>
+  </section>
+
+  <!-- READY TO GO -->
+  <section id="book" class="relative py-20 bg-[#0a3d2e] overflow-hidden">
+    <div class="absolute inset-0 african-pattern opacity-10"></div>
+    <div class="absolute inset-0">
+      <svg class="w-full h-full" viewBox="0 0 1200 200" preserveAspectRatio="none">
+        <path d="M0,100 C300,0 900,200 1200,100 L1200,200 L0,200 Z" fill="white" opacity="0.03"/>
+      </svg>
+    </div>
+    <div class="relative max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-3xl sm:text-4xl font-black text-[#f4f1de]">Ready to Go?</h2>
+      <p class="mt-3 text-[#f4f1de]/80 text-lg">Message us on WhatsApp for instant quotes and confirmation. We operate 24/7 across Vic Falls, Livingstone & Chobe.</p>
+      <div class="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
+        <a href="https://wa.me/263777058665?text=hi%20can%20i%20book%20a%20tour" target="_blank" class="inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1db954] text-white font-bold px-8 py-4 rounded-2xl shadow-wild transition">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5A11.9 11.9 0 0012 0 12 12 0 000 12c0 2.1.6 4.2 1.6 6L0 24l6.3-1.6A12 0 0012 24a12 12 0 008.5-20.5zM12 22a10 0 01-5.1-1.4l-.4-.2-3.7 1 1-3.6-.3-.4A10 10 0 1122 12 10 0 0112 22z"/></svg>
+          WhatsApp +263 777 058 665
+        </a>
+        <a href="mailto:tinashejere08@gmail.com?subject=Victoria%20Falls%20Booking&body=hi%20can%20i%20book" class="inline-flex items-center justify-center gap-2 bg-white text-[#0a3d2e] font-bold px-8 py-4 rounded-2xl hover:bg-[#f4f1de] transition">
+          ✉️ tinashejere08@gmail.com
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#071f18] text-[#f4f1de]/70 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-6 py-10">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-[#d49b3f] to-[#e76f51] flex items-center justify-center">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 2C7 7 4 10 4 14a8 8 0 0016 0c0-4-3-7-8-12z" fill="white" opacity="0.95"/></svg>
+          </div>
+          <span class="font-bold text-[#f4f1de]">victoriafalls2go</span>
+        </div>
+        <div class="flex flex-wrap gap-5 text-sm justify-center md:justify-end">
+          <a href="#transfers" class="hover:text-white transition">Transfers</a>
+          <a href="#adrenalin" class="hover:text-white transition">Adrenalin</a>
+          <a href="#safari" class="hover:text-white transition">Safari</a>
+          <a href="#tours" class="hover:text-white transition">Tours</a>
+          <a href="javascript:void(0)" onclick="openTerms()" class="hover:text-white transition">Terms & Conditions</a>
+        </div>
+        <p class="text-xs text-center md:text-right">© 2026 victoriafalls2go • Victoria Falls, Zimbabwe</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- TERMS MODAL -->
+  <div id="termsModal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4">
+    <div class="absolute inset-0 bg-black/70 backdrop-blur-sm" onclick="closeTerms()"></div>
+    <div class="relative bg-white w-full max-w-2xl rounded-[24px] shadow-2xl max-h-[90vh] flex flex-col">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-black/5">
+        <h3 class="text-lg sm:text-xl font-bold text-[#0a3d2e]">Terms & Conditions – victoriafalls2go</h3>
+        <button onclick="closeTerms()" aria-label="Close" class="w-9 h-9 rounded-full hover:bg-black/5 flex items-center justify-center text-[#0a3d2e]/70 transition">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="overflow-y-auto px-6 py-6" style="line-height:1.6">
+        <div class="flex gap-4 pb-6 mb-6 border-b border-black/5">
+          <div class="w-10 h-10 rounded-xl bg-[#0a3d2e]/10 flex items-center justify-center text-[#0a3d2e] flex-shrink-0">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 1 0 7h5a3.5 3.5 0 0 0 0 7H6"/></svg>
+          </div>
+          <div class="flex-1">
+            <h4 class="font-bold text-[#0a3d2e] mb-2">Availability and Pricing</h4>
+            <p class="text-[15px] text-[#1a2e28]/85">All activities are subject to availability and rates are subject to change.<br>All prices are in USD and per person.<br>All prices exclude National Parks and/or Visa fees.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 pb-6 mb-6 border-b border-black/5">
+          <div class="w-10 h-10 rounded-xl bg-[#0a3d2e]/10 flex items-center justify-center text-[#0a3d2e] flex-shrink-0">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17H2v-4l3-5h9l3 5v4h-2"/><circle cx="7" cy="17" r="2"/><circle cx="15" cy="17" r="2"/></svg>
+          </div>
+          <div class="flex-1">
+            <h4 class="font-bold text-[#0a3d2e] mb-2">Inclusions</h4>
+            <p class="text-[15px] text-[#1a2e28]/85">Return Zambia transfers included.<br>Visa fees excluded.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 pb-6 mb-6 border-b border-black/5">
+          <div class="w-10 h-10 rounded-xl bg-[#0a3d2e]/10 flex items-center justify-center text-[#0a3d2e] flex-shrink-0">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.5 19H9a4 4 0 1 1 0-8 5 5 0 0 1 9.9-1A3.5 3.5 0 1 1 17.5 19z"/></svg>
+          </div>
+          <div class="flex-1">
+            <h4 class="font-bold text-[#0a3d2e] mb-2">Seasonal Availability</h4>
+            <p class="text-[15px] text-[#1a2e28]/85">Dependent on river level and weather conditions.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 pb-6 mb-6 border-b border-black/5">
+          <div class="w-10 h-10 rounded-xl bg-[#0a3d2e]/10 flex items-center justify-center text-[#0a3d2e] flex-shrink-0">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+          </div>
+          <div class="flex-1">
+            <h4 class="font-bold text-[#0a3d2e] mb-2">Bookings</h4>
+            <p class="text-[15px] text-[#1a2e28]/85">A deposit is required to confirm all bookings.<br>Balance payable before or on activity date.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 pb-6 mb-6 border-b border-black/5">
+          <div class="w-10 h-10 rounded-xl bg-[#0a3d2e]/10 flex items-center justify-center text-[#0a3d2e] flex-shrink-0">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/><path d="M9 10h.01M15 10h.01M9 16a4 4 0 0 0 6 0"/></svg>
+          </div>
+          <div class="flex-1">
+            <h4 class="font-bold text-[#0a3d2e] mb-2">Cancellations</h4>
+            <ul class="text-[15px] text-[#1a2e28]/85 space-y-1 list-disc pl-5">
+              <li>48+ hours notice: full refund less 10% admin fee</li>
+              <li>Within 48 hours: 50% charge</li>
+              <li>No show: 100% charge</li>
+              <li>If we cancel due to weather or safety: free reschedule or full refund</li>
+            </ul>
+          </div>
+        </div>
+        <div class="flex gap-4">
+          <div class="w-10 h-10 rounded-xl bg-[#0a3d2e]/10 flex items-center justify-center text-[#0a3d2e] flex-shrink-0">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="flex-1">
+            <h4 class="font-bold text-[#0a3d2e] mb-2">Safety</h4>
+            <ul class="text-[15px] text-[#1a2e28]/85 space-y-1 list-disc pl-5">
+              <li>All activities are at your own risk</li>
+              <li>Follow guide instructions at all times</li>
+              <li>Age, weight, and health restrictions apply</li>
+              <li>Not recommended for pregnant guests or those with heart/back conditions</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="px-6 py-4 bg-[#f4f1de]/60 border-t border-black/5 rounded-b-[24px]">
+        <p class="text-sm text-[#1a2e28]/80">Questions? <a href="https://wa.me/263777058665" target="_blank" class="font-semibold text-[#25D366] hover:underline">WhatsApp +263777058665</a> or <a href="mailto:tinashejere08@gmail.com" class="font-semibold text-[#0a3d2e] hover:underline">email tinashejere08@gmail.com</a></p>
+        <p class="text-xs text-[#1a2e28]/60 mt-1">Last updated: June 2026</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if(menuBtn){ 
+      menuBtn.addEventListener('click', ()=> {
+        mobileMenu.classList.toggle('hidden');
+      });
+      document.querySelectorAll('#mobileMenu a').forEach(link => {
+        link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+      });
+    }
+
+    function openTerms(){
+      const m = document.getElementById('termsModal');
+      if(m){ 
+        m.classList.remove('hidden'); 
+        m.classList.add('flex'); 
+        document.body.style.overflow='hidden'; 
+      }
+    }
+    function closeTerms(){
+      const m = document.getElementById('termsModal');
+      if(m){ 
+        m.classList.add('hidden'); 
+        m.classList.remove('flex'); 
+        document.body.style.overflow=''; 
+      }
+    }
+    document.addEventListener('keydown', e => { 
+      if(e.key === 'Escape') closeTerms(); 
+    });
+  </script>
+</body>
+</html>
